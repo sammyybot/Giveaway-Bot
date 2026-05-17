@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.test
+.env.production
+.env.local
+.npm
+.vscode/
